@@ -448,7 +448,38 @@ th{font:800 13px/1.2 var(--body);letter-spacing:.12em;text-transform:uppercase;c
 </section>
 
 <section id="clips">
-  <div class="sec-head"><h2>Briefing videos</h2><span class="where">Links to be added</span></div>
+  <div class="sec-head"><h2>Trip videos</h2><span class="where">Watch and upload</span></div>
+  <style>
+  .vbtns{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 18px}
+  .vbtn{display:block;text-align:center;text-decoration:none;font:400 22px/1.1 var(--display);color:var(--ink);background:var(--sun);border:2px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--teal);padding:18px 14px}
+  .vbtn.alt{background:var(--pink);color:#fff}
+  .vbtn small{display:block;font:600 14px/1.3 var(--body);margin-top:6px}
+  .vbtn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  .vframe{width:100%;height:520px;border:2px solid var(--ink);border-radius:14px;background:var(--card);margin:0 0 18px}
+  </style>
+  <p>All the videos from the trip live in one shared folder, including the captain's briefing clips. Anyone in the family can watch them and add their own.</p>
+  <div class="vbtns">
+    <a class="vbtn" href="https://drive.google.com/drive/folders/1Vvu_frr4PJGUEN4cYx-BIlTGSI5UBJeo">Watch the videos<small>Opens the shared folder. Tap any video to play it.</small></a>
+    <a class="vbtn alt" href="https://drive.google.com/drive/folders/1Vvu_frr4PJGUEN4cYx-BIlTGSI5UBJeo">Upload a video<small>Opens the same folder so you can add yours.</small></a>
+  </div>
+  <h3>How to upload from your phone</h3>
+  <ol class="steps">
+    <li><div>Tap <b>Upload a video</b>. The folder opens in Google Drive. Sign in with any Google account if it asks.</div></li>
+    <li><div>Tap the <b>+</b> button, then <b>Upload</b>.</div></li>
+    <li><div>Pick your videos from your camera roll. Long videos are fine.</div></li>
+    <li><div>Leave Drive open until the upload finishes. Wi-Fi is much faster than cell data.</div></li>
+  </ol>
+  <div id="vlist"></div>
+  <script>
+  (function(){
+    if(/(^|\.)nerneynavidad\.com$|github\.io$/.test(location.hostname)){
+      var h=document.createElement('h3');h.textContent='In the folder now';
+      var f=document.createElement('iframe');f.className='vframe';f.title='Trip videos folder';f.loading='lazy';f.src='https://drive.google.com/embeddedfolderview?id=1Vvu_frr4PJGUEN4cYx-BIlTGSI5UBJeo#grid';
+      var box=document.getElementById('vlist');box.appendChild(h);box.appendChild(f);
+    }
+  })();
+  </script>
+  <h3>Captain's briefing clips</h3>
   <div class="scroll"><table>
     <tr><th>Clip</th><th>Where</th><th>What it covers</th></tr>
     <tr><td>1</td><td>Stern</td><td>Lowering the dinghy platform</td></tr>
