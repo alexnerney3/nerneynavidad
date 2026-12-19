@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Busy B's onboard guide</title>
+<meta name="claude:search" content="A family guide to the charter catamaran Busy B's, a Voyage 590, written from the captain's briefing. It lists the most important rules, then explains each area of the boat: dinghy platform, anchoring, breaker panel, generator, water maker, heads, air conditioning, helm and sails. It also has a troubleshooting table, routes to avoid, boat specs and open questions. A bright sunset-coloured page with chunky lettering, also called a boat manual or crew handbook.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Plan: Rum Punch Sunset. One bright world by choice, no dark theme: warm cream page, plum ink, pink-to-mango header, white cards with plum outlines and a teal drop shadow, sun-yellow chips. Chunky rounded display type for names and headings, friendly sans for reading. */
+:root{color-scheme:light;--paper:#fff4e6;--card:#ffffff;--ink:#3a1730;--muted:#6d4b61;--line:#efcfb4;--sea:#c81e5a;--sea-soft:#ffe3ea;--pink:#ff5e7e;--teal:#19b8b0;--sun:#ffd23f;--sun-soft:#fff0bf;--port:#d93a22;--port-soft:#ffe3db;--stbd:#0b8079;--stbd-soft:#d8f5f2;--amber:#9a5b00;--amber-soft:#fff0bf;--display:"Lilita One","Arial Rounded MT Bold","Trebuchet MS",sans-serif;--body:"Nunito",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--body);-webkit-text-size-adjust:100%}
+a{color:var(--sea)}
+a:focus-visible{outline:2px solid var(--sea);outline-offset:2px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;line-height:1.1;margin:0}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.mast{padding-block:34px 30px;background:linear-gradient(160deg,#ff5e7e 0%,#ff9a3d 55%,#ffd23f 100%);border-bottom:3px solid var(--ink)}
+.eyebrow{color:var(--ink);font:800 14px/1 var(--body);letter-spacing:.12em;text-transform:uppercase}
+.mast h1{font-size:clamp(56px,15vw,92px);color:#fff;text-shadow:4px 4px 0 var(--ink);margin:10px 0 10px}
+.mast p{margin:0;color:var(--ink);font-weight:600;max-width:52ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;background:var(--ink);border:2px solid var(--ink);border-radius:18px;overflow:hidden;margin-top:22px;box-shadow:4px 4px 0 var(--teal)}
+.facts div{background:var(--card);padding:12px 14px}
+.facts dt{font:800 12px/1.2 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.facts dd{margin:4px 0 0;font-weight:600}
+.sos{display:grid;gap:4px;margin-top:18px;padding:16px 18px;border-radius:18px;background:var(--ink);color:#fff;text-decoration:none;border:2px solid var(--ink);box-shadow:4px 4px 0 #fff}
+.sos-k{color:var(--sun);font:800 14px/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase}
+.sos-n{font-weight:600}
+.sos-t{font:400 clamp(36px,10vw,52px)/1.05 var(--display);color:var(--sun);font-variant-numeric:tabular-nums}
+.sos-h{font-size:14px;opacity:.9}
+a.sos:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:2px solid var(--ink)}
+nav.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+nav.toc a{flex:none;font:800 15px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--ink);padding:8px 12px;border:2px solid var(--ink);border-radius:99px;background:var(--sun)}
+</style>
+<style>
+.years{background:var(--ink);padding:10px 0 12px}
+.years .brand{display:block;font:400 20px/1 var(--display);color:var(--sun);text-decoration:none;margin-bottom:8px}
+.years .row{display:grid;grid-template-columns:repeat(8,1fr);gap:5px}
+.years .row a{font:800 14px/1 var(--body);text-align:center;text-decoration:none;color:#fff;padding:8px 0;border-radius:99px;border:2px solid rgba(255,255,255,.35);font-variant-numeric:tabular-nums}
+.years .row a[aria-current="page"]{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+.years a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.year[hidden]{display:none}
+.empty{padding-block:40px 80px}
+.empty p{font-size:18px;color:var(--muted)}
+</style>
+<nav class="years" aria-label="Years"><div class="wrap">
+  <a class="brand" href="/">Nerney Navidad</a>
+  <div class="row"><a href="/2019/" data-y="2019">2019</a><a href="/2020/" data-y="2020">2020</a><a href="/2021/" data-y="2021">2021</a><a href="/2022/" data-y="2022">2022</a><a href="/2023/" data-y="2023">2023</a><a href="/2024/" data-y="2024">2024</a><a href="/2025/" data-y="2025">2025</a><a href="/2026/" aria-current="page" data-y="2026">2026</a></div>
+</div></nav>
+<div class="year" id="y2026">
+<header class="mast"><div class="wrap">
+  <div class="eyebrow">Voyage 590 catamaran · Onboard guide</div>
+  <h1>Busy B's</h1>
+  <p>Everything the captain told us at the briefing on December 19, organized by area of the boat, with what to do when something stops working.</p>
+  <dl class="facts">
+    <div><dt>Trip</dt><dd>Dec 19 to 26, 2026</dd></div>
+    <div><dt>Base</dt><dd>Soper's Hole, Tortola</dd></div>
+    <div><dt>Charter company</dt><dd>VOYAGE Charters</dd></div>
+    <div><dt>VHF</dt><dd>Channel 16</dd></div>
+  </dl>
+  <a class="sos" href="tel:+27662571002">
+    <span class="sos-k">Emergency contact for the boat</span>
+    <span class="sos-n">Matt · VOYAGE Charters</span>
+    <span class="sos-t">+27 66 257 1002</span>
+    <span class="sos-h">Save this number now. Tap to call.</span>
+  </a>
+</div></header>
+<nav class="toc" aria-label="Sections"><div class="wrap">
+  <a href="#rules">Top rules</a><a href="#help">Get help</a><a href="#dinghy">Dinghy</a><a href="#anchor">Anchoring</a><a href="#panel">Breakers</a><a href="#power">Power</a><a href="#water">Water</a><a href="#heads">Heads</a><a href="#ac">A/C</a><a href="#helm">Helm</a><a href="#sails">Sails</a><a href="#routes">Routes</a><a href="#fix">Fix it</a><a href="#remember">Remember</a><a href="#specs">Specs</a><a href="#open">Open questions</a><a href="#clips">Videos</a>
+</div></nav>
+
+<style>
+main section{padding:40px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:3px solid var(--ink);padding-bottom:8px;margin-bottom:18px}
+.sec-head h2{font-size:34px}
+.where{font:800 13px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h3{font-size:23px;color:var(--sea);margin:26px 0 8px}
+p{margin:0 0 12px;max-width:68ch}
+ul,ol{margin:0 0 14px;padding-left:22px;max-width:68ch}
+li{margin-bottom:6px}
+.steps{list-style:none;padding:0;counter-reset:s;display:grid;gap:8px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:10px;margin:0;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 12px}
+.steps li::before{content:counter(s);font:400 20px/1.3 var(--display);color:var(--sea)}
+.note{border:2px solid var(--ink);border-left:8px solid var(--teal);background:var(--stbd-soft);border-radius:14px;padding:12px 14px;margin:0 0 14px}
+.note.stop{border-left-color:var(--port);background:var(--port-soft)}
+.note.check{border-left-color:var(--sun);background:var(--amber-soft)}
+.note.go{border-left-color:var(--stbd);background:var(--stbd-soft)}
+.note strong:first-child{display:block;font:800 14px/1.2 var(--body);letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.note.stop strong:first-child{color:var(--port)}.note.check strong:first-child{color:var(--amber)}.note.go strong:first-child{color:var(--stbd)}
+.note p:last-child,.note ul:last-child{margin-bottom:0}
+.tag{display:inline-block;font:800 12px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);background:var(--card);white-space:nowrap}
+.tag.q{color:var(--amber);border-color:var(--amber)}
+.scroll{overflow-x:auto;margin:0 0 14px;border:2px solid var(--ink);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{font:800 13px/1.2 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);background:var(--sun-soft)}
+.shot{margin:0 0 16px;background:var(--card);border:2px solid var(--ink);border-radius:14px;overflow:hidden;box-shadow:4px 4px 0 var(--teal);max-width:560px}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{padding:8px 12px;font-size:14px;color:var(--muted);border-top:2px solid var(--ink)}
+.pill{display:inline-block;font:800 12px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;padding:5px 7px;border-radius:99px;white-space:nowrap}
+.pill.on{background:var(--stbd-soft);color:var(--stbd)}.pill.off{background:var(--port-soft);color:var(--port)}.pill.use{background:var(--sun);color:var(--ink)}.pill.ig{background:var(--paper);color:var(--muted);border:1px solid var(--line)}
+</style>
+<main class="wrap">
+
+<style>
+.rules{list-style:none;padding:0;margin:0;counter-reset:r;display:grid;gap:10px;max-width:none}
+.rules li{counter-increment:r;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;background:var(--card);border:2px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--teal);padding:14px;margin:0 4px 4px 0}
+.rules li::before{content:counter(r,decimal-leading-zero);font:400 30px/1 var(--display);color:var(--pink)}
+.rules li img{grid-column:1/-1;order:-1;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;border:2px solid var(--ink);display:block}
+.rules b{display:block;font:400 20px/1.15 var(--display);margin-bottom:3px}
+.rules span{color:var(--muted)}
+</style>
+<section id="rules">
+  <div class="sec-head"><h2>The rules that matter most</h2><span class="where">From the captain</span></div>
+  <ol class="rules">
+    <li><div><b>Never touch the topping lift</b><span>It holds the boom up. Open its jammer without tension on the winch and the boom drops onto the solar panels. The main halyard sits right beside it. Do not mix them up.</span></div></li>
+    <li><div><b>Dinghy platform: slow is pro</b><span>Tap, tap, short hold, then watch. It keeps moving for about a second after you let go. Keep its breaker off whenever nobody is using it.</span></div></li>
+    <li><div><b>Never run the water maker and the barbecue together</b><span>Both need the generator started by hand, and together they overload it. If you start the generator by hand, you must stop it by hand.</span></div></li>
+    <li><div><b>Leave the generator in Auto</b><span>A red or orange light, or "system off, not in auto", means it will not start itself when the batteries get low. Fix it or call the captain.</span></div></li>
+    <li><div><b>Go around, do not cut through</b><span>Enter North Sound from the north. Stay out of the reef cut between Scrub Island, Trellis Bay and Guana Island. See Routes.</span></div></li>
+    <li><div><b>Anchor in sand, never coral or reef</b><span>Then pick a fixed point on shore and make sure the boat is not dragging before anyone relaxes.</span></div></li>
+    <li><div><b>One fresh water tank at a time</b><span>Switch to the other tank just before the one in use reaches 20 gallons.</span></div></li>
+    <li><div><b>A/C fan on low, medium or high. Never auto.</b><span>Auto makes the unit freeze up. Keep the temperature between 18 and 23 °C (64 to 73 °F).</span></div></li>
+    <li><div><b>Keep wet towels and clothes off the outlets</b><span>Moisture in one outlet trips the master breaker and every 120 V outlet on the boat goes dead.</span></div></li>
+    <li><div><b>VHF on channel 16 whenever the boat is moving</b><span>Warm the engines for five minutes before putting them in gear.</span></div></li>
+  </ol>
+</section>
+
+<section id="help">
+  <div class="sec-head"><h2>Getting help</h2></div>
+  <p>The captain watches the boat's batteries and charging from an app on his phone. He will call us if the generator has not started and the batteries are dropping, or if the generator has been running for hours on a full battery.</p>
+  <p>He cannot see the generator's own screen. If the generator will not start, send him a photo of what that screen says.</p>
+  <div class="scroll"><table>
+    <tr><th>Who</th><th>Contact</th></tr>
+    <tr><td><b>Matt</b>, head contact at VOYAGE and our emergency contact for the boat</td><td><b>+27 66 257 1002</b> (mobile, South African number)</td></tr>
+    <tr><td>VOYAGE Charters, Soper's Hole</td><td>+1 (888) 869-2436 · local 284-346-5507 · info@voyagecharters.com</td></tr>
+    <tr><td>On the water</td><td>VHF channel 16</td></tr>
+  </table></div>
+</section>
+
+<section id="dinghy">
+  <div class="sec-head"><h2>Dinghy platform</h2><span class="where">Stern · Clip 1</span></div>
+  <figure class="shot"><img src="img/dinghy-platform.jpg" alt="The captain showing the dinghy platform at the stern, with red and green control buttons beside it" loading="lazy"><figcaption>The dinghy platform at the stern. The red and green buttons on the right are its controls.</figcaption></figure>
+  <p>The dinghy rides on a platform at the back of the boat that lowers into the water. The tender is listed as 15 ft with a 70 hp outboard.</p>
+  <h3>Lowering it</h3>
+  <ol class="steps">
+    <li><div>Switch on <b>Dinghy platform</b> at the breaker panel. The captain left it off on purpose.</div></li>
+    <li><div>Look at both sides, port and starboard, and confirm both have released before you lower. Pressure on one side can stop that side from coming out. <span class="tag q">Confirm</span> the transcript word was unclear. We believe he means the locking pins.</div></li>
+    <li><div>Lower in short taps: tap, tap, a short hold, then see what it does. Never hold the button all the way down or all the way up.</div></li>
+    <li><div>Keep the dinghy level. If the bow tilts up, sight straight across the platform, or adjust the two arms until it sits even.</div></li>
+    <li><div>When you are finished, switch the breaker off again.</div></li>
+  </ol>
+  <div class="note stop"><strong>Why the breaker stays off</strong><p>The up and down buttons at the stern have no cover. People boarding lean on them or grab them by accident, and the platform moves while it is still on its pins.</p></div>
+</section>
+
+<section id="anchor">
+  <div class="sec-head"><h2>Anchoring</h2><span class="where">Bow · Clips 2 and 3</span></div>
+  <figure class="shot"><img src="img/windlass.jpg" alt="Anchor windlass and chain in the bow locker" loading="lazy"><figcaption>The windlass in the bow locker, with its foot buttons above.</figcaption></figure>
+  <ul>
+    <li>Drop the anchor in sand only. Never in coral or reef.</li>
+    <li>Once it is set, choose a fixed point on shore and watch it. If the point moves, the boat is dragging. Stay until you are happy with it.</li>
+    <li>The control on the far right of the helm used to work the anchor. It no longer does. Ignore it.</li>
+  </ul>
+  <div class="note"><strong>Windlass or furler stops working</strong><p>The windlass (anchor winch) and the genoa furler each have their own breaker in a separate box of two. They trip under too much load. They will not show as tripped on the main panel, so reset them at that box. <span class="tag q">Confirm</span> where the box is.</p></div>
+  <figure class="shot"><img src="img/anchor.jpg" alt="Anchor shank and bridle line in the bow" loading="lazy"><figcaption>The anchor and bridle line at the bow.</figcaption></figure>
+  <p><span class="tag">Specs</span> The standard boat carries a 60 kg Delta anchor on 80 m of chain.</p>
+</section>
+
+<section id="panel">
+  <div class="sec-head"><h2>Breaker panel</h2><span class="where">Clips 4 to 7</span></div>
+  <figure class="shot"><img src="img/panel.jpg" alt="The main breaker panel with black water tank gauges on each side" loading="lazy"><figcaption>The main breaker panel. The round gauges on each side show the black water tank levels.</figcaption></figure>
+  <p>Most switches stay exactly as the captain left them. This is what he said about each one.</p>
+  <div class="scroll"><table>
+    <tr><th>Switch</th><th>Setting</th><th>Notes</th></tr>
+    <tr><td>Galley fridge and ice maker</td><td><span class="pill on">Leave on</span></td><td></td></tr>
+    <tr><td>Spare fridge and ice maker</td><td><span class="pill on">Leave on</span></td><td></td></tr>
+    <tr><td>Cabin lights, port and starboard</td><td><span class="pill on">Leave on</span></td><td></td></tr>
+    <tr><td>Water heaters, port and starboard</td><td><span class="pill on">Leave on</span></td><td>They run off the solar panels. Hot water all week.</td></tr>
+    <tr><td>VHF</td><td><span class="pill on">On under way</span></td><td>Monitor channel 16. <span class="tag q">Confirm</span> what he said about night time.</td></tr>
+    <tr><td>CZone, Fusion sound system, 12 V outlets</td><td><span class="pill on">Leave on</span></td><td></td></tr>
+    <tr><td>Bow thruster, windlass, furler, panel lights</td><td><span class="pill on">Leave on</span></td><td>Windlass and furler trip at their own box, not here.</td></tr>
+    <tr><td>Nav instruments, autopilot, B&amp;G</td><td><span class="pill on">Leave on</span></td><td></td></tr>
+    <tr><td>Black water tanks, port and starboard</td><td><span class="pill on">Leave on</span></td><td>Lit means you can read how full the tanks are.</td></tr>
+    <tr><td>Dinghy platform</td><td><span class="pill off">Off unless in use</span></td><td>See Dinghy platform.</td></tr>
+    <tr><td>Cabin A/C, port and starboard</td><td><span class="pill use">As needed</span></td><td>Or use the display in each cabin.</td></tr>
+    <tr><td>Fresh water pumps, port and starboard</td><td><span class="pill use">One at a time</span></td><td>Selects which tank the boat draws from.</td></tr>
+    <tr><td>Water maker</td><td><span class="pill use">When making water</span></td><td>See Water.</td></tr>
+    <tr><td>Port saltwater pump</td><td><span class="pill ig">No instruction</span></td><td>For the anchor locker. He named it without saying more.</td></tr>
+    <tr><td>Bilge pumps: port and starboard main, port and starboard engine</td><td><span class="pill on">Automatic</span></td><td>The top four switches. See "If something stops working" for the alarm.</td></tr>
+    <tr><td>Spare</td><td><span class="pill ig">Ignore</span></td><td></td></tr>
+    <tr><td>Battery switches and battery link</td><td><span class="pill ig">Ignore</span></td><td>Touch them only if the captain calls and asks.</td></tr>
+  </table></div>
+  <div class="note check"><strong>Keep the glass cover on the inverter switch</strong><p>If that switch gets bumped to Off or Charge Only, the inverter stops running and appliances lose power.</p></div>
+  <p>A tripped breaker sits flipped down. Flip it back up. There are more breakers behind the first set.</p>
+  <figure class="shot"><img src="img/breakers-dc.jpg" alt="A cabinet of circuit breakers and wiring" loading="lazy"><figcaption>One of the breaker cabinets. A healthy breaker is flipped up.</figcaption></figure>
+</section>
+
+<section id="power">
+  <div class="sec-head"><h2>Power and generator</h2><span class="where">Clips 8 to 10</span></div>
+  <figure class="shot"><img src="img/control.jpg" alt="Control station with battery screen, two generator panels and water maker control" loading="lazy"><figcaption>The power station: battery screen on top, the two generator panels, and the water maker control at lower right.</figcaption></figure>
+  <p>The colour screen shows the battery level. It read 96 percent when this photo was taken.</p>
+  <p>The boat runs on its batteries, including the air conditioning. The generator starts itself to recharge them when they get low. The captain mentioned 30 percent. We only start it by hand for two things: the <b>water maker</b> and the <b>barbecue</b>.</p>
+
+  <h3>The two master breakers</h3>
+  <div class="scroll"><table>
+    <tr><th></th><th>120 V master (grey)</th><th>220 V master</th></tr>
+    <tr><td><b>Feeds</b></td><td>All outlets and the small appliances</td><td>A/C, water maker, barbecue, microwave, oven, fresh water pumps</td></tr>
+    <tr><td><b>Why it trips</b></td><td>Moisture in an outlet</td><td>Too much load on the generator</td></tr>
+    <tr><td><b>Fix</b></td><td>Find the wet outlet (steps below)</td><td>Turn some things off, then flip it back up</td></tr>
+  </table></div>
+  <figure class="shot"><img src="img/breakers-ac.jpg" alt="AC breakers labelled galley oven, galley hob and cabin aircon" loading="lazy"><figcaption>The AC breakers, labelled by appliance: galley oven, galley hob, and each cabin and saloon air conditioner.</figcaption></figure>
+  <p><b>Loads that trip the 220 V master:</b> water maker with oven, stovetop and all the A/Cs. Or barbecue with oven, stovetop and all the A/Cs. The barbecue draws more than the water maker.</p>
+  <h3>Finding a wet outlet</h3>
+  <ol class="steps">
+    <li><div>Switch off all the individual 120 V breakers.</div></li>
+    <li><div>Flip the grey master back up.</div></li>
+    <li><div>Bring the individual breakers back one at a time.</div></li>
+    <li><div>The one that trips the master is the problem circuit. Leave that one off.</div></li>
+  </ol>
+
+  <h3>Reading the generator panel</h3>
+  <div class="note go"><strong>Normal</strong><p>The panel says <b>Auto</b>. When the generator starts, the display turns white and shows temperature, the light turns green, and it shows that we are charging.</p></div>
+  <div class="note stop"><strong>Not normal</strong><p>"System off, not in auto", "underspeed", or a red or orange light. The generator will not start itself in that state.</p></div>
+  <h3>Putting it back in Auto</h3>
+  <ol class="steps">
+    <li><div>Go to the aft engine room walkway and open it up. The big white box is the Northern Lights generator.</div></li>
+    <li><div>On the screen on its right side, press <b>Auto</b>. Wait a few seconds.</div></li>
+    <li><div>Back upstairs, the panel should read "system ready, waiting to start".</div></li>
+  </ol>
+  <h3>Starting it by hand (water maker or barbecue only)</h3>
+  <figure class="shot"><img src="img/czone.jpg" alt="B&G touchscreen showing the CZone menu" loading="lazy"><figcaption>The CZone touchscreen.</figcaption></figure>
+  <ol class="steps">
+    <li><div>On the touchscreen, swipe to the generator page.</div></li>
+    <li><div>Press <b>Start</b>, then <b>Accept</b>.</div></li>
+    <li><div>A five second countdown runs. The generator actually fires after about 30 seconds while the glow plug heats.</div></li>
+    <li><div>You will hear it start and the screen changes to show the generator running.</div></li>
+    <li><div>When finished: swipe, <b>Stop</b>, <b>Accept</b>. It shuts down in five seconds.</div></li>
+  </ol>
+  <div class="note check"><strong>Do not press Off, Auto or Run on the two generator panels</strong><p>The two Northern Lights panels in the photo above are remote panels. Use the touchscreen for manual starts. Started from those buttons, the generator runs but does not charge. To get back into Auto, press Auto on the generator itself in the engine room. <span class="tag q">Confirm</span> this reading with the captain.</p></div>
+</section>
+
+<section id="water">
+  <div class="sec-head"><h2>Fresh water and water maker</h2><span class="where">Clips 5, 6, 11, 12</span></div>
+  <ul>
+    <li>There are two tanks, port and starboard. The boat draws from one at a time, chosen at the breaker panel. The port tank read 120 gallons at the briefing.</li>
+    <li>Switch tanks just before the one in use reaches 20 gallons.</li>
+    <li>Tank levels show at the helm on the CZone screen under <b>Accessories</b>.</li>
+    <li>Hot water needs nothing from us. The heaters run off solar.</li>
+  </ul>
+  <h3>Making water</h3>
+  <figure class="shot"><img src="img/watermaker.jpg" alt="Water maker control switches" loading="lazy"><figcaption>Water maker control: Feed pump, HP pump, the Running light, Stop, and the Port or Starboard tank selector.</figcaption></figure>
+  <p>The water maker stays off most of the time. The best time to run it is while the boat is under way.</p>
+  <ol class="steps">
+    <li><div>Check the tank you want to fill is below <b>115 gallons</b>. Above that, the switch will not respond because the system reads the tank as full.</div></li>
+    <li><div>Turn on the water maker switch.</div></li>
+    <li><div>Start the generator by hand if it is not already running.</div></li>
+    <li><div>Select the tank, port or starboard, on <b>Water maker control</b>, and select the same tank on CZone under <b>Accessories</b>. If the two do not match, or one is blank, it will not run.</div></li>
+    <li><div>Hold <b>Feed pump</b> for 10 to 15 seconds.</div></li>
+    <li><div>Move straight to <b>HP pump</b> and hold it for 10 to 15 seconds. The light stays lit once it is running.</div></li>
+    <li><div>If the light goes out when you let go, you did not hold one of them long enough. Do it again.</div></li>
+  </ol>
+  <div class="note stop"><strong>Barbecue off first</strong><p>Never run the water maker and the barbecue at the same time. Stop the generator by hand when you finish making water.</p></div>
+  <p>The control has a <b>Stop</b> switch. <span class="tag q">Confirm</span> that Stop is all it takes to shut down, and how long to run it.</p>
+</section>
+
+<section id="heads">
+  <div class="sec-head"><h2>Heads and black water</h2><span class="where">Clip 6</span></div>
+  <p>Each hull has a holding tank for the toilets. The two black water switches on the panel stay on so we can see how full the tanks are.</p>
+  <h3>Pumping the tanks out</h3>
+  <ol class="steps">
+    <li><div>Press and release the pump button for port, then for starboard. Do not hold them.</div></li>
+    <li><div>Each side pumps for 20 minutes and shuts itself off.</div></li>
+    <li><div>If the tanks are still showing full, run the cycle again.</div></li>
+    <li><div>Coming into a marina, switch the pumps off by hand. That cuts all power to them.</div></li>
+  </ol>
+  <div class="note check"><strong>Where to pump</strong><p>The transcript is unclear on where pumping is allowed. Until the captain confirms, pump only while under way in open water, well away from anchorages, mooring fields, marinas and swimmers.</p></div>
+  <p><span class="tag q">Not covered</span> What may go down the toilets. Ask before the first evening. Many charter boats allow nothing but what has been eaten first, with paper going in a bin.</p>
+</section>
+
+<section id="ac">
+  <div class="sec-head"><h2>Air conditioning</h2><span class="where">Cabins · Clips 5 and 13</span></div>
+  <figure class="shot"><img src="img/ac.jpg" alt="Cabin air conditioning display" loading="lazy"><figcaption>A cabin A/C display. The power button is at the bottom left.</figcaption></figure>
+  <ul>
+    <li>Every cabin has its own display with a power button. Green means on.</li>
+    <li>Fan speed is at the top right of the display. Use <b>low</b>, <b>medium</b> or <b>high</b>. Never <b>auto</b>, because the unit freezes up.</li>
+    <li>The displays are in Celsius. Do not set below <b>18 °C</b> (64 °F) or above <b>23 °C</b> (73 °F).</li>
+    <li>The display shows two numbers. At the briefing one cabin read 24, the room, and 21, the setting.</li>
+    <li>All cabin A/C can also be switched off at the breaker panel, port and starboard.</li>
+    <li>The A/C runs off the batteries. No generator needed.</li>
+  </ul>
+</section>
+
+<section id="helm">
+  <div class="sec-head"><h2>At the helm</h2><span class="where">Flybridge · Clips 14, 16, 17</span></div>
+  <figure class="shot"><img src="img/helm.jpg" alt="The helm on the flybridge" loading="lazy"><figcaption>The helm: chart plotter on top, the two engine screens and the VHF below it, one of the electric winches on the left.</figcaption></figure>
+  <h3>Starting the engines</h3>
+  <p>There are two engines, each with its own small screen.</p>
+  <ol class="steps">
+    <li><div>Hold <b>Power</b> until the screen lights green.</div></li>
+    <li><div>An "alarm maintenance transmission" message appears every single time. It is normal. Press <b>Enter</b>.</div></li>
+    <li><div>Press <b>Start</b>.</div></li>
+    <li><div>Let the engines run for about five minutes before putting them in gear.</div></li>
+    <li><div>Give each a quick burst to 1,800 RPM forward, back to neutral, then reverse. Look behind for prop wash from both engines.</div></li>
+    <li><div>To shut down, press <b>Stop</b>.</div></li>
+  </ol>
+  <p>If an engine has a problem, its screen says what it is in plain words, such as an oil warning. Tell the captain what it says.</p>
+  <h3>Chart plotter and autopilot</h3>
+  <ul>
+    <li>The touchscreen gets slow when it sits in the sun. Use the physical controls to zoom and move the chart. <b>X</b> jumps back to our boat.</li>
+    <li>Press <b>Autopilot</b> to engage. The wheel moves by itself, so keep hands clear. Press <b>Standby</b> to take the wheel back. You can adjust the heading while it is engaged.</li>
+    <li>The instrument screens show wind direction, heading, depth, boat speed, and true and apparent wind. Pick whichever pages you like.</li>
+  </ul>
+  <div class="note check"><strong>Depth and draft</strong><p>The depth reading is measured from the bottom of the keel, not the waterline. The captain gave the draft as four feet. The listing says 5 ft and the builder says 5 ft 2 in. Use the deeper number until he confirms.</p></div>
+  <h3>Other controls</h3>
+  <ul>
+    <li><b>Bow thruster:</b> a big help when picking up a mooring. Its control has a cover that pops off. Put the cover back whenever you are not using it.</li>
+    <li><b>VHF:</b> works like any VHF. Keep it on 16.</li>
+    <li><b>Horn:</b> works.</li>
+    <li><b>Far right control:</b> the old anchor control. Ignore it.</li>
+  </ul>
+</section>
+
+<section id="sails">
+  <div class="sec-head"><h2>Sails and lines</h2><span class="where">Flybridge · Clips 15 and 16</span></div>
+  <div class="note stop"><strong>Topping lift: do not touch</strong><p>It is the one line the captain does not want anyone handling. It sits next to the main halyard. Read the label before opening any jammer.</p></div>
+  <ul>
+    <li>The sail bag stays unzipped all week.</li>
+    <li>All three winches are electric. Keep fingers, hair and loose clothing away from a turning winch.</li>
+  </ul>
+  <h3>Reefing lines</h3>
+  <p>Reefing makes the mainsail smaller so the boat stays manageable in stronger wind. This boat has two reefs. Each reef has two lines, one for the front edge of the sail (the luff) and one for the back corner (the clew), so there are four reef lines in all.</p>
+  <ul>
+    <li>The jammers are labeled. Read the label.</li>
+    <li>You can also tell by following the line. First reef lines enter the sail bag low. Second reef lines enter higher up.</li>
+  </ul>
+  <h3>Unfurling the genoa</h3>
+  <p>The genoa is the front sail. Its furler is electric.</p>
+  <ol class="steps">
+    <li><div>Open the jammer.</div></li>
+    <li><div>Put three wraps around the starboard winch, then one turn into the self-tailer.</div></li>
+    <li><div>With the jammer open, furl out while taking in the sheet on the winch.</div></li>
+  </ol>
+  <p><span class="tag q">Not covered</span> The recording stops here. Furling back in, raising and lowering the main, and putting in a reef are missing.</p>
+</section>
+
+<section id="routes">
+  <div class="sec-head"><h2>Routes to avoid</h2><span class="where">Chart plotter · Clip 14</span></div>
+  <p>The captain pointed at the chart for both of these, so the recording does not name the exact cuts. What he said is first. What we found afterward is marked as research and still needs his confirmation.</p>
+  <h3>North Sound and Leverick Bay</h3>
+  <div class="note stop"><strong>Captain</strong><p>Do not cut through. It is shallow and very narrow. Go around and come in from the north.</p></div>
+  <p><span class="tag">Research</span> Charter guides commonly mark the channel between Virgin Gorda and Mosquito Island as off limits because it is shallow and unmarked. The marked channel is on the north side of the sound. This is very likely the cut he meant.</p>
+  <h3>Scrub Island, Trellis Bay, Guana Island</h3>
+  <div class="note stop"><strong>Captain</strong><p>Do not cut through here. The reef has taken several of the charter company's boats. It sticks out and has channel markers, and people still hit it.</p></div>
+  <p><span class="tag">Research</span> Charter guides often mark the channel between Little Camanoe and Beef Island, near the airport, as off limits, and a marker there shows the reef. This may be the spot. <span class="tag q">Confirm</span> on the chart with the captain before going that way.</p>
+  <h3>Savannah Bay</h3>
+  <p><span class="tag q">Confirm</span> It came up at the briefing, but the recording does not make clear whether it is off limits or simply not on our plan.</p>
+</section>
+
+<section id="fix">
+  <div class="sec-head"><h2>If something stops working</h2></div>
+  <div class="scroll"><table>
+    <tr><th>What you see</th><th>Likely cause</th><th>What to do</th></tr>
+    <tr><td>No outlet works anywhere</td><td>120 V master tripped by a wet outlet</td><td>Follow "Finding a wet outlet" under Power.</td></tr>
+    <tr><td>A/C, oven, microwave and taps all dead</td><td>220 V master tripped by overload, or the inverter switch was bumped</td><td>Turn off some big loads, flip the master up, check the inverter switch.</td></tr>
+    <tr><td>Windlass or furler dead</td><td>Its own breaker tripped</td><td>Reset at the separate two-breaker box.</td></tr>
+    <tr><td>Dinghy platform does nothing</td><td>Its breaker is off, as intended</td><td>Switch on Dinghy platform at the panel.</td></tr>
+    <tr><td>Water maker switch does nothing</td><td>Tank is above 115 gallons</td><td>Wait until it drops below, or fill the other tank.</td></tr>
+    <tr><td>Water maker will not run</td><td>Tank choice differs between its control and CZone, or the generator is off</td><td>Match both selections. Start the generator.</td></tr>
+    <tr><td>Water maker light goes out</td><td>A pump button was released too soon</td><td>Hold Feed, then HP, for a full 10 to 15 seconds each.</td></tr>
+    <tr><td>Generator light red or orange, or "not in auto"</td><td>Generator is out of Auto</td><td>Press Auto on the generator in the engine room. If it stays, photograph the screen and send it to the captain.</td></tr>
+    <tr><td>Bilge alarm on the B&amp;G screen, such as "port main bilge"</td><td>That automatic bilge pump is stuck</td><td>On the breaker panel, hold down that pump's spring-loaded switch until the alarm clears. If it keeps returning, something is stuck under the pump. Call Matt.</td></tr>
+    <tr><td>Cabin A/C stops cooling</td><td>Fan set to auto and the unit has iced up</td><td>Set the fan to low, medium or high. Keep within 18 to 23 °C.</td></tr>
+    <tr><td>Chart plotter laggy</td><td>Screen is hot from the sun</td><td>Use the buttons instead of touch.</td></tr>
+    <tr><td>"Alarm maintenance transmission" at engine start</td><td>Normal</td><td>Press Enter.</td></tr>
+  </table></div>
+</section>
+
+<section id="remember">
+  <div class="sec-head"><h2>Other things to remember</h2><span class="where">Research, not from the captain</span></div>
+  <p>These come from charter magazines and BVI charter guides. They are the problems that most often spoil a week on a boat like this.</p>
+  <ul>
+    <li><b>Lines in the propellers.</b> A rope around a prop is one of the most common charter problems. Before reversing, anchoring or picking up a mooring, one person pulls the dinghy line in short. Make it a standing job.</li>
+    <li><b>Mooring balls.</b> A single line to the mooring can chafe through and set the boat adrift. Ask the captain how he wants this boat tied to a mooring.</li>
+    <li><b>Dragging anchor.</b> Common and dangerous. Check the fixed point again after the wind shifts and before bed.</li>
+    <li><b>Electrics, reefing and the dinghy</b> are where charter trouble usually starts. All three are covered above. Read those sections twice.</li>
+    <li><b>The dinghy kit.</b> Before leaving the big boat, check fuel, paddles, a light for night trips, and life jackets.</li>
+    <li><b>Water maker and dirty water.</b> Silt and fine particles clog the membrane. That fits the captain's advice to run it under way, in clean open water.</li>
+    <li><b>Engine overheating.</b> The usual cause is seaweed or debris in the cooling water intake. If an engine screen shows a temperature warning, stop that engine and call.</li>
+    <li><b>Report small faults early.</b> One public review of the charter company from April 2026 describes a week with lighting, generator and engine starting problems. Faults are easier to fix on day one near the base than on day five at Anegada.</li>
+    <li><b>Most accidents are human error.</b> Slow down near reefs, moorings and docks, and keep one person on lookout at the bow when the water gets shallow.</li>
+  </ul>
+  <h3>Trip housekeeping</h3>
+  <ul>
+    <li>Anyone 18 or older who fishes needs a BVI licence, $45 each.</li>
+    <li>The Wi-Fi router is activated on arrival and fees apply.</li>
+    <li>The mast stands about 89.5 ft above the water.</li>
+    <li>The boat goes back to Soper's Hole on Saturday, December 26.</li>
+  </ul>
+</section>
+
+<section id="specs">
+  <div class="sec-head"><h2>The boat at a glance</h2><span class="where">From the listings and builder</span></div>
+  <div class="scroll"><table>
+    <tr><th>Item</th><th>Detail</th></tr>
+    <tr><td>Model</td><td>Voyage 590 hybrid, built by Voyage Yachts in South Africa. The builder's plate reads hull 590 #10, 2023.</td></tr>
+    <tr><td>Length and beam</td><td>58.5 ft long, 28.5 ft wide</td></tr>
+    <tr><td>Draft</td><td>5 ft (listing), 5 ft 2 in (builder), 4 ft (captain)</td></tr>
+    <tr><td>Engines</td><td>Two 80 hp diesels, plus a bow thruster</td></tr>
+    <tr><td>Fuel</td><td>250 US gallons</td></tr>
+    <tr><td>Fresh water</td><td>250 US gallons in two tanks, plus a water maker</td></tr>
+    <tr><td>Cabins</td><td>6 doubles with their own bathrooms, 2 single cabins in the bows</td></tr>
+    <tr><td>Heads and showers</td><td>8 electric toilets, 9 showers</td></tr>
+    <tr><td>Sleeps</td><td>14 (builder's plate: max passengers 14, max load 2,676 kg)</td></tr>
+    <tr><td>Sails</td><td>Full-batten mainsail with 2 reefs (captain), genoa on an electric furler, 3 electric winches</td></tr>
+    <tr><td>Outlets</td><td>110 V and USB in the saloon, galley and every cabin</td></tr>
+    <tr><td>Barbecue</td><td>Electric, per the captain. The builder's standard spec says propane.</td></tr>
+    <tr><td>Tender</td><td>15 ft dinghy, 70 hp outboard</td></tr>
+  </table></div>
+</section>
+
+<section id="open">
+  <div class="sec-head"><h2>Still to confirm with the captain</h2></div>
+  <ol>
+    <li>The exact cuts to avoid at North Sound and near Scrub, Trellis and Guana. Was Savannah Bay off limits?</li>
+    <li>Where black water may be pumped out, and what may go down the toilets.</li>
+    <li>Why only one fresh water tank runs at a time. The recording cut off.</li>
+    <li>Whether the Stop switch is all it takes to shut down the water maker, and how long to run it.</li>
+    <li>What to do if a bilge alarm keeps coming back. The recording cut off.</li>
+    <li>Generator: never press Off, Auto or Run on the two remote panels, and only press Auto in the engine room. Is that right?</li>
+    <li>VHF at night: off, or another channel?</li>
+    <li>Where the windlass and furler breaker box is.</li>
+    <li>Draft: four feet or five?</li>
+    <li>Colours of the main halyard, topping lift and reef lines.</li>
+    <li>Furling the genoa back in, raising and dropping the mainsail, and reefing.</li>
+    <li>Raising the dinghy platform, who may drive the dinghy, and night rules.</li>
+    <li>Where the life jackets, fire extinguishers, first aid kit and propane shut-offs are.</li>
+  </ol>
+</section>
+
+<section id="clips">
+  <div class="sec-head"><h2>Trip videos</h2><span class="where">Watch and upload</span></div>
+  <style>
+  .vbtns{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 18px}
+  .vbtn{display:block;text-align:center;text-decoration:none;font:400 22px/1.1 var(--display);color:var(--ink);background:var(--sun);border:2px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--teal);padding:18px 14px}
+  .vbtn.alt{background:var(--pink);color:#fff}
+  .vbtn small{display:block;font:600 14px/1.3 var(--body);margin-top:6px}
+  .vbtn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  .vframe{width:100%;height:520px;border:2px solid var(--ink);border-radius:14px;background:var(--card);margin:0 0 18px}
+  </style>
+  <p>All the videos from the trip live in one shared folder, including the captain's briefing clips. Anyone in the family can watch them and add their own.</p>
+  <div class="vbtns">
+    <a class="vbtn" href="https://drive.google.com/drive/folders/1Vvu_frr4PJGUEN4cYx-BIlTGSI5UBJeo">Watch the videos<small>Opens the shared folder. Tap any video to play it.</small></a>
+    <a class="vbtn alt" href="https://drive.google.com/drive/folders/1Vvu_frr4PJGUEN4cYx-BIlTGSI5UBJeo">Upload a video<small>Opens the same folder so you can add yours.</small></a>
+  </div>
+  <h3>How to upload from your phone</h3>
+  <ol class="steps">
+    <li><div>Tap <b>Upload a video</b>. The folder opens in Google Drive. Sign in with any Google account if it asks.</div></li>
+    <li><div>Tap the <b>+</b> button, then <b>Upload</b>.</div></li>
+    <li><div>Pick your videos from your camera roll. Long videos are fine.</div></li>
+    <li><div>Leave Drive open until the upload finishes. Wi-Fi is much faster than cell data.</div></li>
+  </ol>
+  <div id="vlist"></div>
+  <script>
+  (function(){
+    if(/(^|\.)nerneynavidad\.com$|github\.io$/.test(location.hostname)){
+      var h=document.createElement('h3');h.textContent='In the folder now';
+      var f=document.createElement('iframe');f.className='vframe';f.title='Trip videos folder';f.loading='lazy';f.src='https://drive.google.com/embeddedfolderview?id=1Vvu_frr4PJGUEN4cYx-BIlTGSI5UBJeo#grid';
+      var box=document.getElementById('vlist');box.appendChild(h);box.appendChild(f);
+    }
+  })();
+  </script>
+  <h3>Captain's briefing clips</h3>
+  <div class="scroll"><table>
+    <tr><th>Clip</th><th>Where</th><th>What it covers</th></tr>
+    <tr><td>1</td><td>Stern</td><td>Lowering the dinghy platform</td></tr>
+    <tr><td>2</td><td>Stern</td><td>Anchoring in sand, checking for drag</td></tr>
+    <tr><td>3</td><td>To confirm</td><td>Windlass and furler breakers</td></tr>
+    <tr><td>4</td><td>Breaker panel</td><td>Panel overview</td></tr>
+    <tr><td>5</td><td>Breaker panel</td><td>Pump alarm, cabin A/C, cabin lights, water tank selection</td></tr>
+    <tr><td>6</td><td>Breaker panel</td><td>VHF, switches that stay on, water heaters, dinghy breaker, black water</td></tr>
+    <tr><td>7</td><td>Breaker panel</td><td>Inverter switch, what a tripped breaker looks like</td></tr>
+    <tr><td>8</td><td>Breaker panel</td><td>120 V and 220 V masters, generator status, remote monitoring</td></tr>
+    <tr><td>9</td><td>Generator panel</td><td>Auto mode, the panel in the engine room</td></tr>
+    <tr><td>10</td><td>Touchscreen</td><td>Starting and stopping the generator by hand</td></tr>
+    <tr><td>11</td><td>Water maker control</td><td>Water maker start-up</td></tr>
+    <tr><td>12</td><td>Helm</td><td>CZone Accessories, tank levels</td></tr>
+    <tr><td>13</td><td>Cabin</td><td>A/C display</td></tr>
+    <tr><td>14</td><td>Helm</td><td>Chart plotter, routes to avoid</td></tr>
+    <tr><td>15</td><td>Helm</td><td>Sail bag, halyard, topping lift, reef lines</td></tr>
+    <tr><td>16</td><td>Helm</td><td>Bow thruster, unfurling the genoa</td></tr>
+    <tr><td>17</td><td>Helm</td><td>Autopilot, instruments, engines, VHF, horn</td></tr>
+  </table></div>
+</section>
+
+<style>
+footer{margin-top:40px;border-top:1px solid var(--line);padding:22px 0 48px;color:var(--muted);font-size:14px}
+footer ul{padding-left:18px}
+</style>
+</main>
+<footer><div class="wrap">
+  <p>Written from 17 recordings of the captain's briefing on December 19, 2026, plus the boat's charter listings and the builder's specification. The recordings were machine transcribed and some words were unclear. Anything marked Confirm should be checked with the captain before we rely on it. When this page and the captain disagree, the captain is right.</p>
+  <p>Research sources:</p>
+  <ul>
+    <li><a href="https://yachtwarriors.com/bvi-redlined-areas-off-limits">Yacht Warriors: BVI redlined areas</a></li>
+    <li><a href="https://www.cruisingworld.com/charter/challenges-on-charter">Cruising World: Challenges on charter</a></li>
+    <li><a href="https://sailmagazine.com/charter/four-things-chartering-taught-me/">SAIL: Stuff I've learned on charter</a></li>
+    <li><a href="https://yachtwarriors.com/es/top-10-mistakes-to-avoid-on-a-yacht-charter">Yacht Warriors: Top 10 charter mistakes</a></li>
+    <li><a href="https://boatingmag.com/story/how-to/things-to-consider-before-booking-a-bareboat-charter/">Boating: Before booking a bareboat charter</a></li>
+    <li><a href="https://www.catamarans.com/catamaran-charter-newsletters/HOW-NOT-TO-BE-A-BAD-CAPTAIN">Catamarans.com: How not to be a bad captain</a></li>
+    <li><a href="https://www.trustpilot.com/review/www.voyagecharters.com">Trustpilot: Voyage Charters review</a></li>
+    <li><a href="https://virginislandsailing.com/yacht/busy-bs-bareboat-charter-in-virgin-islands-british/">Virgin Island Sailing: Busy B's listing</a></li>
+    <li><a href="https://www.cruisingworld.com/sailboats/review-voyage-590/">Cruising World: Voyage 590 review</a></li>
+  </ul>
+</div></footer>
+</div>
+</body>
+</html>
